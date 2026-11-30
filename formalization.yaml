@@ -23,7 +23,7 @@ sources:
     type: "original-proof"
     relationship: "other"
     note: >-
-      The counterexample k = 2 * 197 * 7^42 + 1 and its proof, first presented in this formalization.
+      The counterexample k = 2 * 197 * 7^42 + 1 and its proof, first presented in this formalization to the author's knowledge.
     author_endorsement: "participated"
   - title: "A337830: Odd integers k such that 6^((k-1)/2) + 1 == 0 (mod k*(k-1)/2)"
     authors:
@@ -89,8 +89,9 @@ review:
   reviewers: []
   notes: >-
     Machine-checked with leanprover/comparator (statement equality, permitted axioms, Lean kernel and
-    nanoda replay). No independent human review before submission. Whether this counterexample
-    appears elsewhere has not been established by a literature search.
+    nanoda replay). No independent human review before submission. Checked before submission (Nov 30 2026): the OEIS entry (revision #30) still states the conjecture,
+    all listed terms a(6)..a(18) are 1 mod 406, no counterexample was found by web search, and the
+    sequence does not appear in the Palomar registry. No wider literature search.
 
 alignment:
   statements:
