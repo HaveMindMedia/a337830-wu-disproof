@@ -1,3 +1,5 @@
+> **This repository has moved.** It now lives at [HaveMindMedia/oeis-mirror-clocks/a337830-wu-disproof](https://github.com/HaveMindMedia/oeis-mirror-clocks/tree/main/a337830-wu-disproof), with its full history. This copy is archived and read-only.
+
 # A counterexample to Wu's conjecture on OEIS A337830
 
 [OEIS A337830](https://oeis.org/A337830): odd integers k such that 6^((k-1)/2) + 1 == 0 (mod k*(k-1)/2).
